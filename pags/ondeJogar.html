@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XADREZ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/ondeJogar.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav id="navbar" style="background-color: #0a0b0b;">
+        <div class="conjuntoDarkMode">
+            <ion-icon name="sunny-outline"></ion-icon>
+            <div id="btnDarkMode">
+                <div id="indicator" class="indicator"></div>
+            </div>
+            <ion-icon name="moon-outline"></ion-icon>
+        </div>
+
+        <div id="itensHeader">
+            <img class="logo" src="../img/logo.png" alt="LogoHeader">
+            <a href="../index.html" class="link2">
+                <h1>Xadrez</h1>
+                <h3>.ae</h3>
+            </a>
+        </div>
+        <button type="button" id="menuBtn" style="color: #0a0b0b; background-color: #f9e6c7;"><ion-icon name="menu"></ion-icon></button>
+    </nav>
+
+    <aside>
+        <div class="menu">
+            <button type="button" id="loginBtn" value="login">
+                <a href="./login.html" class="link">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <h3>perfil</h3>
+                </a>
+            </button>
+            <ul class="listaMenu">
+                <li>
+                    <a href="./ondeJogar.html">Onde Jogar?</a>
+                </li>
+                <li>
+                    <a href="#">Exemplo 1</a>
+                </li>
+                <li>
+                    <a href="#">Exemplo 2</a>
+                </li>
+                <li>
+                    <a href="#">Exemplo 1</a>
+                </li>
+                <li>
+                    <a href="#">Exemplo 2</a>
+                </li>
+            </ul>
+        </div>
+        <div id="closeBtn"><ion-icon name="close-outline"></ion-icon></div>
+    </aside>
+    <div class="fillet"></div>
+
+    <main style="margin-top: 100px;">
+        <div class="titulo">
+            <div class="preTitulo"></div><h1 class="mainTitle">Onde Jogar?</h1>
+        </div>
+        <p>Se você não tem com sigo um tabuleiro e peças para jogar xadrez. Exitem sites e aplicativos onde o xadrez pode ser jogado, ensinado, onde você pode se interessar mais sobre e conhecer jogadas como Pastorzinho, Gambitos e muito mais. Além de também poder acompanhar e ver transmissões de partidas oficias.</p>
+
+        <h2>Sites:</h2>
+        <section class="linksSites">
+            <div class="siteCell">
+                <a href="https://chess.com" target="_blank">
+                    <img class="imagem" src="https://www.generalatlantic.com/wp-content/uploads/2022/01/chess.png"  alt="Rei Branco">
+                </a>
+                <p>
+                    O Chess.com é uma das plataformas mais populares dedicadas ao jogo de xadrez disponíveis para computador e celulares Android e iPhone. Ele oferece modo de partidas online para jogadores do mundo inteiro competirem entre si de forma gratuita, além de conter dicas para aprender e aprimorar as habilidades no xadrez.
+                </p>
+            </div>
+
+            <div class="siteCell">
+                <a href="https://chesss24.com" target="_blank">
+                    <img class="imagem" src="https://assets.chess24.com/assets/0d1b6e1141a8ddb013b63c8b8e9de6c0/images/c24-logo-web.svg" alt="Rei Branco">
+                </a>
+                <p>
+                    O Chess24 é um site e aplicativo de xadrez que oferece modo online gratuito para jogadores e permite assistir a outras partidas e torneios em tempo real. A sua interface é bastante intuitiva.
+                    Uma das características da plataforma é a opção "Playzone", que permite aos jogadores jogarem partidas rápidas de xadrez em um ritmo acelerado. Isso é ideal para quem deseja praticar e melhorar suas habilidades de forma mais dinâmica.
+                </p>
+            </div>
+
+            <div class="siteCell">
+                <a href="https://lichess.org/" target="_blank">
+                    <img class="imagem" src="../img/LiChessBranco.png">
+                </a>
+                <p>
+                    O Lichess é uma plataforma de xadrez online que possibilita uma experiência completa e gratuita para jogadores de todos os níveis se enfrentarem. Com interface intuitiva, a plataforma oferece modos de jogo como clássico, partidas rápidas e partidas por correspondência. Se precisar, o Lichess também conta com lições interativas, táticas e análise de partidas a fim de aprimorar o aprendizado.
+                </p>
+            </div>
+
+            <div class="siteCell">
+                <a href="https://store.steampowered.com/app/518060/Chess_Ultra/" target="_blank">
+                    <img class="imagem" src="../img/chessUltra.png">
+                </a>
+                <p>
+                    Desenvolvido pela Ripstone Games, o Chess Ultra oferece uma experiência de xadrez realista e envolvente com gráficos de alta qualidade e recursos avançados. Ele contém modo de jogo online e oferece tutoriais interativos para jogadores iniciantes a fim de aprender regras e estratégias do tabuleiro.
+                </p>
+            </div>
+        </section>
+        
+        <section>
+            <div class="titulo">
+                <div class="preTitulo"></div><h1 class="mainTitle">Referências: </h1>
+            </div>
+            <p>
+                Referências de sites que usamos como fontes de inspiração para as informações, links e imagens utilizados:
+            </p>
+            <div class="refs">
+                <a href="https://canaltech.com.br/apps/como-jogar-xadrez-online-apps-e-sites/" target="_blank">
+                    <img class="imagem" src="../img/CanalTech.png" alt="Canal Tech">
+                </a>
+                <a href="https://chess.com" target="_blank">
+                    <img class="imagem" src="https://www.generalatlantic.com/wp-content/uploads/2022/01/chess.png"  alt="Rei Branco">
+                </a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

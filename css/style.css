@@ -1,0 +1,505 @@
+/* FONTES 'NOTO SANS' e 'POPPINS' JÁ IMPORTADAS */
+/*
+font-family: 'Noto Sans', sans-serif;
+font-family: 'Poppins', sans-serif;
+*/
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Poppins:wght@500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main * {
+    color: var(--main-color);
+}
+
+.link {
+    text-decoration: none;
+    color: #1c1c1c;
+    transition: .2s;
+}
+
+.link:hover {
+    color: #554e4e;
+}
+
+.link2 {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+:root {
+    --main-color: #0a0b0b;
+    --second-color: #fefffe;
+    --alternative-color: #f9e6c7;
+    --alternative-color2: #cccc;
+    --alternative-color3: #432818;
+    --alternative-color4: #99582a;
+}
+
+::-webkit-scrollbar { /* BARRA DE ROLAGEM DO SITE */
+    height: 10px;
+    width: 5px;
+}
+
+::-webkit-scrollbar-track { /* FUNDO DA ROLAGEM DO SITE */
+    background-color: var(--second-color);
+}
+
+::-webkit-scrollbar-thumb { /* BARRA DE INDICAÇÃO DE ONDE ESTÁ NA VERTICAL DO SITE */
+    background-color: var(--main-color);
+}
+
+body {
+    background-color: var(--second-color);
+}
+
+/* -------------- NavBar superior -------------- */
+nav {
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    position: fixed;
+    width: 100%;
+    background-color: transparent;
+    backdrop-filter: blur(8px);
+    color: #fefffe;
+
+    height: 80px;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    z-index: 3;
+
+    transition: background-color .5s ease;
+}
+
+#itensHeader {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: -1;
+}
+
+#itensHeader .logo {
+    width: min(80px, 12vw);
+    margin-right: 10px;
+}
+
+#itensHeader a {
+    display: flex;
+    align-items: baseline;
+}
+
+#itensHeader h1 {
+    font-size: min(30pt, 7vw);
+    color: #fefffe;
+}
+
+#itensHeader h3 {
+    font-size: min(14pt, 5vw);
+    color: var(--alternative-color2);
+}
+
+#menuBtn {
+    background-color: transparent;
+    color: #fefffe;
+    width: 50px;
+    height: 50px;
+    font-size: 20pt;
+    margin-right: 2vw;
+    border: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: transform .3s ease, background-color .4s ease;
+}
+#menuBtn:hover {
+    transform: scale(1.2);
+}
+
+/* -------------- DARK MODE DA PÁGINA -------------- */
+.conjuntoDarkMode {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: min(10px, 1vw);
+    margin-left: 2vw;
+    margin-top: 3px;
+}
+
+.conjuntoDarkMode #btnDarkMode {
+    background-color: #cccc;
+    width: min(50px, 8vw);
+    height: min(20px, 4vw);
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* LUGAR DO BOTÃO EM RELAÇÃO À BARRA */
+
+    cursor: pointer;
+}
+
+.conjuntoDarkMode #btnDarkMode .indicator {
+    background-color: rgb(66, 62, 62);
+    width: min(30px, 5vw);
+    height: min(30px, 5vw);
+    border-radius: 50%;
+    left: -2px;
+    position: relative;
+
+    transition: transform .3s;
+}
+
+.conjuntoDarkMode ion-icon {
+    font-size: min(30px, 5vw);
+}
+
+/* -------------- Menu Lateral "aside" -------------- */
+aside {
+    position: fixed;
+    right: -300px;
+    height: 100%;
+    width: 300px;
+    background-color: #ccc;
+    z-index: 4;
+    transition: transform .5s;
+    overflow: hidden scroll;
+}
+
+aside .menu {
+    display: flex;
+    margin-top: 50px;
+    width: 100%;
+    height: 100vh;
+    border-bottom-left-radius: 20px;
+
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+aside .menu #loginBtn {
+    background-color: transparent;
+    border: 0;
+    align-self: self-end;
+    margin-right: 20px;
+}
+
+aside .menu #loginBtn h3 {
+    display: block;
+}
+
+aside .menu #loginBtn ion-icon {
+    font-size: 40pt;
+}
+
+/* LISTA DE LINKS NO ASIDE */
+aside .listaMenu {
+    list-style: none;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid;
+}
+
+aside .listaMenu li {
+    padding: 5px;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .4s;
+}
+
+aside .listaMenu a {
+    color: #0a0b0b;
+    font-size: 16pt;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform .5s, color .1s;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PSEUDO ELEMENTO CRIADO PARA DAR O EFEITO DO HOVER */
+aside .listaMenu a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 5%;
+    height: 100%;
+    background-color: #1c1c1c;
+    transition: width .4s;
+    z-index: -1;
+    border-bottom-left-radius: 20px;
+}
+
+aside .listaMenu a:hover::before{
+    width: 100%;
+}
+
+aside .listaMenu li a:hover {
+    transform: translateX(-12px) scale(1.05);
+    color: var(--alternative-color);
+}
+
+/* BOTÃO DE FECHAR DO ASIDE */
+aside #closeBtn {
+    background-color: #d22c36;
+    color: whitesmoke;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 26pt;
+    border-radius: 50%;
+    cursor: pointer;
+
+    transition: transform .2s, background-color .3s;
+}
+aside #closeBtn:hover {
+    transform: scale(1.1);
+    background-color: #a01c27;
+}
+
+.fillet {
+    z-index: 3;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    opacity: 0.6;
+    position: fixed;
+
+    display: none;
+}
+
+/* -------------- DIV DE ABERTURA "header" -------------- */
+header {
+    position: relative;
+    width: 100%;
+    top: 0;
+    z-index: -1;
+    height: auto;
+}
+
+header video {
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+
+header .filter {
+    background: linear-gradient(rgba(0, 0, 0, 0.200), rgba(0, 0, 0, 0.400), rgba(0, 0, 0, 0.700), rgb(0, 0, 0));
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* -------------- CONTEÚDO PRINCIPAL -------------- */
+main {
+    max-width: 100%;
+    margin: 50px 8vw;
+}
+
+main h1 {
+    margin-bottom: 10px;
+}
+
+main h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14pt;
+}
+
+main ul {
+    margin: 10px 40px;
+    list-style: square;
+}
+
+main p {
+    margin: 15px 0;
+}
+
+/* TÍTULOS */
+.preTitulo {
+    width: 5px;
+    height: min(34px, max(22px, 4vw));
+    background-color: #432818;
+    margin-right: 5px;
+}
+
+.titulo {
+    display: flex;
+    align-items: baseline;
+    margin: 20px 0;
+}
+
+.titulo h1 {
+    font-size: min(34pt, max(22pt, 6vw));
+    font-family: 'Poppins', sans-serif;
+    color: var(--main-color);
+}
+
+/* LISTA DE PEÇAS */
+main .mainComoJogar #piecesSpace {
+    display: flex;
+    margin-top: 20px;
+}
+
+main .mainComoJogar #piecesSpace .piecesLeft {
+    width: 50%;
+}
+
+main .mainComoJogar #piecesSpace .piecesRight {
+    width: 50%;
+    margin-top: 100px;
+}
+
+main .mainComoJogar ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 110px;
+}
+
+main .mainComoJogar ul li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    align-items: center;
+    border: 2px solid var(--main-color);
+    width: 90%;
+    padding: 20px;
+    border-radius: 15px;
+
+    position: relative;
+}
+
+main .mainComoJogar ul li .peca {
+    width: min(300px, max(150px, 25vw));
+    transition: transform .5s;
+}
+
+main .mainComoJogar ul li .tabuleiro {
+    position: absolute;
+    top: 70px;
+    width: min(150px, max(75px, 12.5vw));
+    opacity: 0;
+    transition: transform .5s, opacity .5s;
+}
+
+main .mainComoJogar ul li:hover .peca {
+    transform: translateX(-20%);
+}
+
+main .mainComoJogar ul li:hover .tabuleiro {
+    opacity: 1;
+    transform: scale(1.1) translateX(30%);
+}
+
+/* IMAGENS PARA O PEÃO */
+main .mainComoJogar ul li .tabuleiroPeao1, .tabuleiroPeao2 {
+    position: absolute;
+    top: 20%;
+    width: 100px;
+    opacity: 0;
+
+    transition: .5s;
+}
+
+main .mainComoJogar ul li:hover .tabuleiroPeao1 {
+    opacity: 1;
+    transform: scale(1.1) translate(40px);
+}
+
+main .mainComoJogar ul li:hover .tabuleiroPeao2 {
+    opacity: 1;
+    transform: scale(1.1) translate(145px);
+}
+
+.animado {
+    animation: moveMargin 1s alternate;
+}
+
+@keyframes moveMargin {
+    from {
+        margin-left: 5%;
+    }
+    to {
+        margin-left: 0%;
+    }
+}
+
+/* --------------------------> PÁGINA "ONDE JOGAR" */
+.linksSites {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.linksSites .siteCell {
+    width: 2fr;
+    border: solid 1px #432818;
+    border-radius: 20px;
+    padding: 50px;
+
+    transition: .4s;
+}
+
+.linksSites .siteCell:hover {
+    transform: scale(1.05);
+    background-color: rgb(192, 192, 192);
+}
+
+.linksSites .siteCell img {
+    width: 60%;
+}
+
+.refs {
+    display: flex;
+    align-items: center;
+}
+
+.refs img {
+    width: min(300px, max(150px, 35vw));
+}
+
+@media (max-width:768px) {
+    main {
+        margin: 50px 4vw;
+    }
+    main .mainComoJogar ul li {
+        border: 1px solid var(--main-color);
+        width: 110%;
+    }
+
+    /* --------------------------> PÁGINA "ONDE JOGAR" */
+    .linksSites {
+        grid-template-columns: 1fr;
+    }
+}
