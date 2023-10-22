@@ -503,3 +503,23 @@ main .mainComoJogar ul li:hover .tabuleiroPeao2 {
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width:640px) {
+    main .mainComoJogar #piecesSpace {
+        flex-direction: column;
+        gap: 0px;
+    }
+    main .mainComoJogar #piecesSpace .piecesLeft {
+        width: 100%;
+    }
+    main .mainComoJogar #piecesSpace .piecesRight {
+        width: 100%;
+        margin: 0;
+    }
+    main .mainComoJogar ul {
+        gap: 5px;
+    }
+    main .mainComoJogar ul li {
+        width: 90%;
+    }
+}
