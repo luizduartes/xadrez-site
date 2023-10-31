@@ -8,6 +8,7 @@
     <script src="./js/script.js" defer></script>
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
 </head>
 <body>
     <nav id="navbar">
@@ -104,18 +105,18 @@
             <h2>Peças do tabuleiro:</h2>
             <div id="piecesSpace">
                 <div class="piecesLeft">
-                    <ul>
-                        <li>
+                    <ul class="piecesLeftList">
+                        <li class="pieceCardbox">
                             <img src="img/BrancoRei.png" alt="Rei" class="peca">
                             <img src="img/MovRei.png" alt="Mov Rei" class="tabuleiro">
                             <p><b>Rei</b>: O rei pode se mover para qualquer casa que esteja diretamente ao lado dele para cima, para baixo, para os lados ou na diagonal. Aqui vai um exemplo:</p>
                         </li>
-                        <li>
+                        <li class="pieceCardbox">
                             <img src="img/BrancoTorre.png" alt="Torre" class="peca">
                             <img src="img/MovTorre.png" alt="Mov Torre" class="tabuleiro">
                             <p><b>Torre</b>: A torre pode se mover para frente, para trás e para os lados como uma dama. Somente não para as diagonais. Veja:</p>
                         </li>
-                        <li>
+                        <li class="pieceCardbox">
                             <img src="img/BrancoCavalo.png" alt="Cavalo" class="peca">
                             <img src="img/MovCavalo.png" alt="Mov Cavalo" class="tabuleiro">
                             <p><b>Cavalo</b>: O cavalo é a única peça de xadrez que não anda em linha reta. O cavalo se move duas casas em uma direção e depois vira e anda mais uma em outra direção, ou melhor, em formato semelhante à um L. É a única peça capaz de pular sobre outras peças. Segue um exemplo:</p>
@@ -123,18 +124,18 @@
                     </ul>
                 </div>
                 <div class="piecesRight">
-                    <ul>
-                        <li>
+                    <ul class="piecesRightList">
+                        <li class="pieceCardbox">
                             <img src="img/BrancoDama.png" alt="Dama" class="peca">
                             <img src="img/MovDama.png" alt="Mov Dama" class="tabuleiro">
                             <p><b>Dama</b>: A dama, a peça mais importante do tabuleiro, pode se mover para frente, para trás, para os lados e na diagonal como um rei. A dama pode mover-se quantas casas quiser em cada uma dessas direções. Segue um exemplo:</p>
                         </li>
-                        <li>
+                        <li class="pieceCardbox">
                             <img src="img/BrancoBispo.png" alt="Bispo" class="peca">
                             <img src="img/MovBispo.png" alt="Nov Bispo" class="tabuleiro">
                             <p><b>Bispo</b>: O bispo pode se mover apenas na diagonal como uma damaCada lado começa com dois bispos, um em uma casa clara e outro em uma casa escura. Demonstração:</p>
                         </li>
-                        <li>
+                        <li class="pieceCardbox">
                             <img src="img/BrancoPeao.png" alt="Peão" class="peca">
                             <img src="img/MovPeao.png" alt="Mov Peão" class="tabuleiroPeao1">
                             <img src="img/movPeaoComer.png" alt="Peão Comer" class="tabuleiroPeao2">
@@ -146,5 +147,9 @@
         <p>Agora que você sabe como as peças se movem, é hora de arrumar o tabuleiro e iniciar a partida. Cada jogador começa com uma casa clara no canto inferior direito. As torres são colocadas nos cantos, com cavalos ao lado delas, seguidos pelos bispos. Reis e damas são colocados nas casas centrais da fileira de trás com a dama em casa de mesma cor. Todos os peões começam na 2ª fileira. E assim se espelha do outro lado do tabuleiro. Agora tente fazer:</p>
         </section>
     </main>
+
+    <footer>
+        <img src="./img/wave.svg" alt="WaveCSS">
+    </footer>
 </body>
 </html>

@@ -14,7 +14,7 @@ const preTitulo = document.querySelectorAll(".preTitulo")
 const activeDarkMode = localStorage.getItem("activeDarkMode");
 // Se o activeDarkMode estiver definido no localStorage e for igual a "true", defina o modo escuro inicialmente
 if (activeDarkMode === "true") {
-    document.getElementById("indicator").style.cssText = `transform: translateX(22px); background-color: ${darkMode};`
+    document.getElementById("indicator").style.cssText = `transform: translateX(78%); background-color: ${darkMode};`
     root.style.setProperty("--second-color", darkColor);
     root.style.setProperty("--main-color", lightColor);
     imagens.forEach(img => {
@@ -106,36 +106,37 @@ fillet.addEventListener("click", () => {
     }
 });
 
-// ---------------- ANIMAÇÃO DE QUANDO OS TÍTULOS ESTIVEREM NA TELA ----------------
-function isElementInViewport(el) {
-    let rect = el.getBoundingClientRect();
-    return (
-        rect.top >= 0 &&
-        rect.left >= 0 &&
-        rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
-        rect.right <= (window.innerWidth || document.documentElement.clientWidth)
-    );
-}
+// ---------------- Sistema do Scroll Reveal ----------------
+window.sr = ScrollReveal({ reset: true })
+const main = document.querySelector("main")
+const sections = main.childNodes
 
-function handleScroll() {
-    let elementos = document.querySelectorAll('.mainTitle');
+// Cardbox das peças
+const piecesCards = document.querySelectorAll(".pieceCardbox")
 
-    elementos.forEach(function (elemento) {
-        if (isElementInViewport(elemento) && !elemento.classList.contains('animado')) {
-            elemento.classList.add('animado');
-        }
-    });
+sections.forEach((section) => {
+    sr.reveal(section, {
+        // Customização do ScrollReveal
+        delay: 100,
+        duration: 1500,
+        origin: "right",
+        distance: "100px",
+        reset: false,
+    })
+})
 
-    // Verifique se todos os elementos estão animados
-    let todosAnimados = Array.from(elementos).every(function (elemento) {
-        return elemento.classList.contains('animado');
-    });
+sr.reveal(".mainTitle", {
+    delay: 100,
+    duration: 1500,
+    origin: "right",
+    distance: "100px",
+    reset: false,
+})
 
-    // Se todos os elementos estiverem animados, remova o event listener de rolagem
-    if (todosAnimados) {
-        window.removeEventListener('scroll', handleScroll);
-    }
-}
-
-window.addEventListener('scroll', handleScroll);
-handleScroll();
+piecesCards.forEach((card) => {
+    sr.reveal(card, {
+        duration: 800,
+        scale: 1.05,
+        rotate: { x:0, y:90, z:0 }
+    })
+})
