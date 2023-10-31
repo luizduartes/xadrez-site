@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XADREZ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/ondeJogar.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav id="navbar" style="background-color: #0a0b0b;">
+        <div class="conjuntoDarkMode">
+            <ion-icon name="sunny-outline"></ion-icon>
+            <div id="btnDarkMode">
+                <div id="indicator" class="indicator"></div>
+            </div>
+            <ion-icon name="moon-outline"></ion-icon>
+        </div>
+
+        <div id="itensHeader">
+            <img class="logo" src="../img/logo.png" alt="LogoHeader">
+            <a href="../index.html" class="link2">
+                <h1>Xadrez</h1>
+                <h3>.ae</h3>
+            </a>
+        </div>
+        <button type="button" id="menuBtn" style="color: #0a0b0b; background-color: #f9e6c7;"><ion-icon name="menu"></ion-icon></button>
+    </nav>
+
+    <aside>
+        <div class="menu">
+            <button type="button" id="loginBtn" value="login">
+                <a href="./login.html" class="link">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <h3>perfil</h3>
+                </a>
+            </button>
+            <ul class="listaMenu">
+                <li>
+                    <a href="./ondeJogar.html">Onde Jogar?</a>
+                </li>
+                <li>
+                    <a href="./pags/noticias.html">Notícias</a>
+                </li>
+            </ul>
+        </div>
+        <div id="closeBtn"><ion-icon name="close-outline"></ion-icon></div>
+    </aside>
+    <div class="fillet"></div>
+
+    <main style="margin-top: 100px;">
+        <div class="titulo">
+            <div class="preTitulo"></div><h1 class="mainTitle">Últimas notícias sobre xadrez:</h1>
+        </div>
+        
+        <section class="linkNews">
+
+            <a href="https://new.chess24.com/pt/wall/news/grand-swiss-6-caruana-vidit-sindarov-join-leaders">
+                <div class="News">
+                    <h2>Grand Swiss 6: Caruana, Vidit, Sindarov juntam-se aos líderes:</h2>
+                    <img class="" src="https://cdn.sanity.io/images/j7ywltkm/production/b50c715c97967804c06322d65d7cec534c3ef84d-800x496.jpg?auto=format&w=828&q=80">
+                    <p>Hikaru Nakamura, Andrey Esipenko e Arjun Erigaisi foram pegos na liderança do FIDE Grand Swiss na Rodada 6 por Fabiano Caruana, Vidit Gujrathi, Javokhir Sindarov, Alexandr Predke e Radoslaw Wojtaszek, que venceram suas partidas para se juntar ao grupo líder de 8 jogadores . Anna Muzychuk é a única líder do evento feminino depois de derrotar a líder anterior Bibisara Assaubayeva.</p>
+                </div>
+            </a>
+            <a href="https://new.chess24.com/pt/wall/news/grand-swiss-6-caruana-vidit-sindarov-join-leaders">
+                <div class="News">
+                    <h2>Grand Swiss 5: Assaubayeva e Nakamura lideram</h2>
+                    <img class="" src="https://cdn.sanity.io/images/j7ywltkm/production/94bce001a1827205f4f7aac57158a5742f194cca-800x567.jpg?auto=format&w=828&q=80">
+                    <p>Bibisara Assaubayeva é a única líder do Grande Suíço Feminino da FIDE após a 5ª rodada, após derrotar Tan Zhongyi para chegar a 4,5/5. No aberto Andrey Esipenko empatou com Fabiano Caruana e foi pego na liderança em 4/5 por Hikaru Nakamura, que fez três gols após vitória sobre Alexey Sarana, e Arjun Erigaisi, que venceu o Jogo do Dia contra Rinat Jumabayev. Firouzja-Niemann foi um empate emocionante.</p>    
+                </div>
+            </a>
+            <a href="https://new.chess24.com/pt/wall/news/yakubboev-wins-qatar-masters-arjun-heartbreak">
+                <div class="News">
+                    <h2>Yakubboev ganha Qatar Masters, Arjun Heartbreak</h2>
+                    <img class="" src="https://cdn.sanity.io/images/j7ywltkm/production/2c7bcddb9433d7e2f6ca60e427c44219026eb24b-800x510.jpg?auto=format&w=828&q=80">
+                    <p>Nodirbek Yakubboev, 19º cabeça-de-chave, é o surpreendente vencedor do Masters do Qatar depois de derrotar seu homônimo Nodirbek Abdusattorov por 2 a 0 em um playoff de blitz. Abdusattorov já havia se beneficiado de um erro terrível de Arjun Erigaisi, que fez uma partida brilhante apenas para perder uma torre quando estava prestes a empatar e vencer o playoff. Hikaru Nakamura terminou em 5º, enquanto Magnus Carlsen quase perdeu novamente antes de empatar e terminar em 16º, com uma perda de 17,2 pontos de rating.</p>    
+                </div>
+            </a>
+            <a href="https://new.chess24.com/pt/wall/news/qatar-masters-7-carlsen-gambles-and-loses-again">
+                <div class="News">
+                    <h2>Qatar Masters 7: Carlsen arrisca e perde novamente</h2>
+                    <img class="" src="https://cdn.sanity.io/images/j7ywltkm/production/a26a54496eb6cd70c11b22f65612a40d5d75a128-800x509.jpg?auto=format&w=828&q=80">
+                    <p>Campeão Num. 1 - As esperanças de Magnus Carlsen de defender o título do Qatar Masters praticamente desapareceram depois de um sacrifício contra Karthikeyan Murali ter resultado em outra derrota, desta vez com as peças brancas. Arjun Erigaisi é o único cabeça-de-chave entre os 10 primeiros no grupo de seis líderes, embora Hikaru Nakamura, Anish Giri e Nodirbek Abdusattorov estejam meio ponto atrás. Nosso Jogo do Dia viu Gregory Kaidanov, de 64 anos, chocar Jorden van Foreest com o famoso sacrifício do Presente Grego.</p>
+                </div>
+            </a>
+        </section>
+
+        <div class="titulo">
+            <div class="preTitulo"></div><h1 class="mainTitle">Para mais notícias:</h1>
+        </div>
+        <section class="linksSites">
+            
+        </section>
+    </main>
+</body>
+</html>
