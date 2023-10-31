@@ -523,3 +523,32 @@ main .mainComoJogar ul li:hover .tabuleiroPeao2 {
         width: 90%;
     }
 }
+
+/* --------------------------> PÁGINA "Notícias" -> Victor */
+.linkNews {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.linkNews .News {
+    width: 2fr;
+    height: 80%;
+    border: solid 1px #432818;
+    border-radius: 20px;
+    padding: 50px;
+
+    transition: .4s;
+}
+.linkNews .News:hover {
+    transform: scale(1.02);
+}
+
+.linkNews .News img {
+    width: 100%;
+    border-radius: 1.5%;
+}
+
+main a{
+    text-decoration: none;
+}
