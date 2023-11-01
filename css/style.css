@@ -343,7 +343,7 @@ main {
     max-width: 100%;
     margin: 0 8vw;
     padding: 40px 30px;
-    padding-bottom: 190px;
+    padding-bottom: 15vw;
 }
 
 main h1 {
@@ -482,7 +482,7 @@ footer {
     width: 100%;
     position: absolute;
     position: relative;
-    bottom: 250px;
+    bottom: 18vw;
 }
 
 footer img {
@@ -525,7 +525,7 @@ footer img {
 
 @media (max-width:768px) {
     main {
-        margin: 50px 4vw;
+        margin: 0px 4vw;
     }
     main .mainComoJogar ul li {
         border: 1px solid var(--main-color);

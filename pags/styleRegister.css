@@ -33,12 +33,13 @@ body {
 }
 
 .spaceLogin {
+    position: fixed;
     background-color: #cccc;
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 700px;
+    height: 100vh;
 }
 
 .login {
@@ -62,7 +63,7 @@ body {
     flex-direction: row;
     column-gap: 80px;
     justify-content: center;
-    margin: 5px 0;
+    margin: 20px 0;
 }
 
 .genero div {
@@ -92,7 +93,7 @@ body {
     border: 0;
     box-shadow: 0 5px 10px rgba(0, 8, 0, 0.411);
     height: 30px;
-    width: 400px;
+    width: max(40vw, 100px);
     padding: 2px 20px;
 }
 
