@@ -53,7 +53,14 @@ main * {
 }
 
 body {
-    background-color: var(--second-color);
+    background-image: url(../img/pecasFundo.png);
+    animation: movimentoDiagonal 50s linear infinite;
+    background-size: 400px;
+}
+
+@keyframes movimentoDiagonal {
+    from { background-position: 0 0; }
+    to { background-position: 100% 40%; }
 }
 
 /* -------------- NavBar superior -------------- */
@@ -300,7 +307,7 @@ header {
     position: relative;
     width: 100%;
     top: 0;
-    z-index: -1;
+    z-index: 1;
     height: auto;
 }
 
@@ -310,20 +317,8 @@ header::before {
     height: 60px;
     position: absolute;
     bottom: -40px;
-    z-index: -3;
+    z-index: -1;
     background: linear-gradient(to bottom, #0a0b0b, transparent);
-}
-
-header::after {
-    content: "";
-    background-color: #1c1c1c;
-    bottom: -150px;
-    left: 65%;
-    position: absolute;
-    width: 350px;
-    height: 350px;
-    border-radius: 50%;
-    z-index: -2;
 }
 
 header video {
@@ -344,8 +339,11 @@ header .filter {
 
 /* -------------- CONTEÚDO PRINCIPAL -------------- */
 main {
+    background-color: var(--second-color);
     max-width: 100%;
-    margin: 50px 8vw;
+    margin: 0 8vw;
+    padding: 40px 30px;
+    padding-bottom: 190px;
 }
 
 main h1 {
@@ -484,7 +482,7 @@ footer {
     width: 100%;
     position: absolute;
     position: relative;
-    bottom: 80px;
+    bottom: 250px;
 }
 
 footer img {
