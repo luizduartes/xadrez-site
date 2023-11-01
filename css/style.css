@@ -498,6 +498,7 @@ footer img {
 
 .linksSites .siteCell {
     width: 2fr;
+    height: min-content;
     border: solid 1px #432818;
     border-radius: 20px;
     padding: 50px;
@@ -520,7 +521,7 @@ footer img {
 }
 
 .refs img {
-    width: min(300px, max(150px, 35vw));
+    width: min(300px, max(100px, 35vw));
 }
 
 @media (max-width:768px) {
@@ -588,4 +589,21 @@ main a{
 }
 main li {
     margin-top:10px ;
+}
+
+/* RESPONSIVO DO "NOTÍCIAS" */
+@media (max-width:680px) {
+    .linkNews {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* --------------------------> PÁGINA "ESPORTES" */
+.videoEsporte {
+    margin-top: 30px;
+}
+
+.videoEsporte video {
+    width: max(270px, 55vw);
 }
