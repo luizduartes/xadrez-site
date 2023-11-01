@@ -10,6 +10,8 @@ const lightColor = "whitesmoke";
 const imagens = document.querySelectorAll(".imagem")
 // Array da class "preTitulo" para as linhas antes do Titulo
 const preTitulo = document.querySelectorAll(".preTitulo")
+// Elemento "wave" no footer
+const wave = document.querySelector(".wave")
 
 const activeDarkMode = localStorage.getItem("activeDarkMode");
 // Se o activeDarkMode estiver definido no localStorage e for igual a "true", defina o modo escuro inicialmente
@@ -23,6 +25,7 @@ if (activeDarkMode === "true") {
     preTitulo.forEach(pre => {
         pre.style.backgroundColor = 'var(--alternative-color)'
     });
+    wave.style.filter = "invert(1)"
 } else {
     // Caso contrário, defina o modo claro inicialmente
     document.getElementById("indicator").style.cssText = `background-color: ${lightMode};`
@@ -34,6 +37,7 @@ if (activeDarkMode === "true") {
     preTitulo.forEach(pre => {
         pre.style.backgroundColor = '#432818'
     });
+    wave.style.filter = "invert(0)"
 }
 
 // Adicione o evento de clique no botão para alternar entre os modos, como você já tem
@@ -55,6 +59,7 @@ btn.addEventListener("click", () => {
         preTitulo.forEach(pre => {
             pre.style.backgroundColor = '#432818'
         });
+        wave.style.filter = "invert(0)"
     } else {
         document.getElementById("indicator").style.cssText = `transform: translateX(22px); background-color: ${darkMode};`
         localStorage.setItem("activeDarkMode", true)
@@ -68,6 +73,7 @@ btn.addEventListener("click", () => {
         preTitulo.forEach(pre => {
             pre.style.backgroundColor = 'var(--alternative-color)'
         });
+        wave.style.filter = "invert(1)"
     }
 });
 
